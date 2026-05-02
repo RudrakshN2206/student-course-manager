@@ -1,0 +1,7 @@
+target/
+.mvn/apache-maven-*/
+.mvn/jdk8/
+.mvn/*.zip
+*.class
+.idea/
+.vscode/
